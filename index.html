@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/style.css" />
+    <title>Tombola Italiana</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <h1>Tombola</h1>
+        <p class="sub">Tabellone italiano</p>
+      </header>
+
+      <section class="controls">
+        <button id="drawBtn">Estrai numero</button>
+
+        <button id="resetBtn" class="secondary">Reset</button>
+      </section>
+
+      <section id="board" class="board"></section>
+
+      <footer class="footer">
+        <small>Numeri estratti: <span id="drawnCount">0</span>/90</small>
+      </footer>
+    </main>
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
